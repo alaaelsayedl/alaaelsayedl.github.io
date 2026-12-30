@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alaa Elsayed — Online Coaching</title>
+<meta name="claude:search" content="One-page online fitness coaching site. Visitors read the approach, compare Standard and Premium plans for 1, 3 or 6 months, and message the coach on Instagram. Black and dark gold gym style, similar to a link-in-bio coaching landing page.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--card:#161616;--ink:#f3efe4;--mute:#b5ad9a;--gold:#b08d2f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Archivo,Arial,sans-serif}
+.wrap{max-width:62rem;margin:auto;padding:0 1.25rem}
+header{background:#000;color:var(--gold);padding:1.25rem 0 4rem;border-bottom:3px solid var(--gold)}
+nav{display:flex;justify-content:space-between;gap:1rem;font-weight:700}
+nav a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.05;font-stretch:125%;font-weight:900}
+h1{font-size:clamp(2.6rem,10vw,6rem);margin:4rem 0 1.25rem}
+h2{font-size:clamp(1.8rem,5vw,3rem);margin-bottom:1.5rem}
+.btn{display:inline-block;margin-top:1.5rem;padding:.85rem 1.5rem;background:var(--gold);color:#0a0a0a;font-weight:800;text-decoration:none;border-radius:.3rem}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+section{padding-top:4rem}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.point{border-top:4px solid var(--gold);padding-top:.75rem}
+.point p,.mute{color:var(--mute)}
+.bar{display:flex;align-items:center;justify-content:center;gap:4px;height:7rem;margin-bottom:1.25rem}
+.bar i{width:1rem;height:6rem;background:var(--gold);border-radius:3px}
+.bar b{width:30%;height:.6rem;background:var(--mute)}
+.months{display:flex;gap:.5rem;justify-content:center;margin-bottom:1.5rem}
+.months button{font:700 1rem Archivo,Arial,sans-serif;padding:.6rem 1rem;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:2rem;cursor:pointer}
+.months button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.plan{background:var(--card);padding:1.75rem;border-radius:.5rem}
+.plan.pro{border:4px solid var(--gold)}
+.price{font-size:1.8rem;font-weight:900;margin:.5rem 0}
+ul,ol{padding-left:1.2rem}
+details{border-bottom:1px solid var(--mute);padding:1rem 0}
+summary{font-weight:700;cursor:pointer}
+footer{margin-top:4rem;padding:3rem 0;background:#000;color:var(--gold);border-top:3px solid var(--gold)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav><span>Alaa Elsayed</span><a href="#plans">Plans</a></nav>
+<h1>Build your<br>stronger self.</h1>
+<p>Online coaching with a program written around your goals, your level and your work schedule.</p>
+<a class="btn" href="#plans">See the plans</a>
+</div></header>
+<main class="wrap">
+<section>
+<h2>How I coach</h2>
+<div class="grid">
+<div class="point"><h3>Your own program</h3><p>Written for your goal and experience, not copied from a template.</p></div>
+<div class="point"><h3>Tracked progress</h3><p>We record your lifts and adjust the plan based on results.</p></div>
+<div class="point"><h3>Fits your life</h3><p>Long shifts or a busy week? The training days are built around them.</p></div>
+</div>
+<p class="mute" style="margin-top:1.5rem">I completed the IATD personal trainer course.</p>
+</section>
+<section id="plans">
+<h2>Choose your plan</h2>
+<div class="bar" aria-hidden="true"><span id="l" style="display:flex;gap:4px"></span><b></b><span id="r" style="display:flex;gap:4px"></span></div>
+<div class="months" role="group" aria-label="Plan length">
+<button data-m="1">1 month</button><button data-m="3">3 months</button><button data-m="6">6 months</button>
+</div>
+<div class="grid">
+<div class="plan"><h3>Standard</h3><p class="price" data-p="std"></p>
+<ul><li>Personal training program</li><li>Progress tracking</li><li>Weekly check-in</li></ul>
+<a class="btn" href="https://ig.me/m/alaaelsayed.x">Message me about Standard</a></div>
+<div class="plan pro"><h3>Premium</h3><p class="price" data-p="pro"></p>
+<ul><li>Everything in Standard</li><li>More frequent check-ins</li><li>Exercise form feedback from your videos</li><li>Extra guidance for beginners</li></ul>
+<a class="btn" href="https://ig.me/m/alaaelsayed.x">Message me about Premium</a></div>
+</div>
+</section>
+<section>
+<h2>How to start</h2>
+<ol><li>Pick a plan and a length.</li><li>Send me a message on Instagram.</li><li>We talk about your goals and confirm the details.</li></ol>
+</section>
+<section>
+<h2>Questions</h2>
+<details><summary>I’m a beginner. Which plan?</summary><p>Premium, because it includes form feedback and extra guidance.</p></details>
+<details><summary>How do we communicate?</summary><p>Through Instagram messages.</p></details>
+<details><summary>How do I pay?</summary><p>We agree on it in the chat before you start.</p></details>
+</section>
+</main>
+<footer><div class="wrap">
+<h2>Ready to start?</h2>
+<a class="btn" href="https://ig.me/m/alaaelsayed.x">Message @alaaelsayed.x</a>
+</div></footer>
+<script>
+// Put your real prices here
+const prices={std:{1:"500 EGP",3:"1000 EGP",6:"1500 EGP"},pro:{1:"Price on request",3:"Price on request",6:"Price on request"}};
+function pick(m){
+ document.querySelectorAll("[data-m]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==m));
+ document.querySelectorAll("[data-p]").forEach(p=>p.textContent=prices[p.dataset.p][m]);
+ const plates="<i></i>".repeat(m==1?1:m==3?2:3);
+ l.innerHTML=plates;r.innerHTML=plates;
+}
+document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>pick(b.dataset.m));
+pick(3);
+</script>
+</body>
+</html>
